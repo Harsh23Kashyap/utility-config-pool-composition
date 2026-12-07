@@ -1,0 +1,16 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["oup-pool-bench"],
+  "steps": [
+    {"name": "pick seed 1004", "actions": [{"click": "[data-seed='1004']"}], "expect": [{"text": ["#evidence", "0\\.288"]}, {"text": ["#evidence", "below the 95 percent interval"]}]},
+    {"name": "compare with seed 1001", "actions": [{"select": ["#compare", "1001"]}], "expect": [{"text": ["#result", "seed 1001: D 0\\.526"]}, {"text": ["#result", "Seed 1001 shows the larger shrink"]}]},
+    {"name": "open methods and limits", "actions": [{"click": "#methods summary"}], "expect": [{"visible": "#methods li"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "^paused$"]}]},
+  "colorSchemes": ["dark"],
+  "export": {"before": [{"click": "[data-seed='1002']"}], "trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 8
+}

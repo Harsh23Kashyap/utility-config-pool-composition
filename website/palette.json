@@ -1,0 +1,20 @@
+{"pairs": [
+ {"name": "light ink on page", "fg": "#1f2328", "bg": "#f6f4ee", "kind": "text"},
+ {"name": "light ink on card", "fg": "#1f2328", "bg": "#fffdf8", "kind": "text"},
+ {"name": "light secondary on card", "fg": "#4a4f57", "bg": "#fffdf8", "kind": "text"},
+ {"name": "light muted on page", "fg": "#5f646c", "bg": "#f6f4ee", "kind": "text"},
+ {"name": "light accent text on card", "fg": "#084888", "bg": "#fffdf8", "kind": "text"},
+ {"name": "white on accent button", "fg": "#ffffff", "bg": "#084888", "kind": "text"},
+ {"name": "light OUP mark on card", "fg": "#084888", "bg": "#fffdf8", "kind": "ui"},
+ {"name": "light UP carbon mark on card", "fg": "#6b6f76", "bg": "#fffdf8", "kind": "ui"},
+ {"name": "light control border on card", "fg": "#6b6f76", "bg": "#fffdf8", "kind": "ui"},
+ {"name": "dark ink on page", "fg": "#ecebe6", "bg": "#16181b", "kind": "text"},
+ {"name": "dark ink on card", "fg": "#ecebe6", "bg": "#1e2125", "kind": "text"},
+ {"name": "dark secondary on card", "fg": "#c4c3bd", "bg": "#1e2125", "kind": "text"},
+ {"name": "dark muted on page", "fg": "#a9a8a2", "bg": "#16181b", "kind": "text"},
+ {"name": "dark accent text on card", "fg": "#8cb8ea", "bg": "#1e2125", "kind": "text"},
+ {"name": "dark text on accent button", "fg": "#16181b", "bg": "#8cb8ea", "kind": "text"},
+ {"name": "dark OUP mark on card", "fg": "#8cb8ea", "bg": "#1e2125", "kind": "ui"},
+ {"name": "dark UP carbon mark on card", "fg": "#9a9ea5", "bg": "#1e2125", "kind": "ui"},
+ {"name": "dark control border on card", "fg": "#9a9ea5", "bg": "#1e2125", "kind": "ui"}
+]}

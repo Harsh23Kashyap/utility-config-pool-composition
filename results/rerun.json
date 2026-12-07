@@ -1,0 +1,62 @@
+{
+ "label": "clean rerun",
+ "environment": "same locked environment (environment/.venv, uv.lock, no rebuild); python -B, PYTHONDONTWRITEBYTECODE=1, PYTHONNOUSERSITE=1, empty PYTHONPYCACHEPREFIX, minimal env",
+ "commands": [
+  "cd ../../toolkit && python3 -m prt heavy -- ./environment/.venv/bin/python -B ./validate/rerun_cohort.py"
+ ],
+ "rerun_dir": "results/rerun/",
+ "seeds": [
+  1000,
+  1001,
+  1002,
+  1003,
+  1004
+ ],
+ "worker_exit_codes": {
+  "1000": 0,
+  "1001": 0,
+  "1002": 0,
+  "1003": 0,
+  "1004": 0
+ },
+ "compared": [
+  "arms.random.configs",
+  "arms.random.log10_ratio",
+  "arms.random.max_gap",
+  "arms.random.median_gap",
+  "arms.random.oup.days",
+  "arms.random.oup.pick_gap",
+  "arms.random.oup.share_time_far",
+  "arms.random.up.days",
+  "arms.random.up.pick_gap",
+  "arms.random.up.share_time_far",
+  "arms.top.configs",
+  "arms.top.log10_ratio",
+  "arms.top.max_gap",
+  "arms.top.median_gap",
+  "arms.top.oup.days",
+  "arms.top.oup.pick_gap",
+  "arms.top.oup.share_time_far",
+  "arms.top.up.days",
+  "arms.top.up.pick_gap",
+  "arms.top.up.share_time_far",
+  "diff_random_minus_top",
+  "eps",
+  "pool",
+  "seed",
+  "top"
+ ],
+ "excluded_fields": [
+  "wall_s"
+ ],
+ "tolerances": {
+  "float fields including arms.*.log10_ratio and diff_random_minus_top (D)": 1e-09,
+  "configs and null fields": "exact"
+ },
+ "max_abs_float_difference": 0.0,
+ "matched": true,
+ "differences": [],
+ "not_rerun": [
+  "baseline seed 987 (scripts/baseline.py), outside the 12-minute time box"
+ ]
+}

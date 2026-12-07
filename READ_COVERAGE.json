@@ -1,0 +1,108 @@
+{
+ "paper": {
+  "title": "Utilitarian Algorithm Configuration for Infinite Parameter Spaces",
+  "version": "arXiv 2405.18246 v3 (ICLR 2025)",
+  "url": "https://arxiv.org/abs/2405.18246",
+  "pdf_sha256": "cf3b79e45a1b28481285d35ad008bc20106f3ee9ea27cb8f10d8a1777092e39d"
+ },
+ "depth": "express",
+ "sections_read": [
+  "Abstract",
+  "1 Introduction",
+  "3 The Case of Few Configurations: OUP (Algorithm 1, definitions, Lemmas 1 and 2, Theorem 1 statement)",
+  "5 Empirical Evaluation (opening, utility functions, datasets)",
+  "5.1 The Case of Few Configurations",
+  "6 Conclusion"
+ ],
+ "pages_total": 18,
+ "pages_read": 7,
+ "pages_skimmed": 11,
+ "pages_read_list": [
+  1,
+  4,
+  5,
+  6,
+  7,
+  8,
+  10
+ ],
+ "pages_skimmed_list": [
+  2,
+  3,
+  9,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18
+ ],
+ "figures_total": 7,
+ "figures_inspected": [
+  "Figure 1, minisat panel, log-Laplace utility (image from arXiv source img/)",
+  "Figure 1, minisat panel, uniform utility (image from arXiv source img/)",
+  "Figure 2, minisat panel (image from arXiv source img/)"
+ ],
+ "code": {
+  "repo": "https://github.com/drgrhm/coup",
+  "commit": "8f55ae6b39dab91f9a6dff0308fa8ee847295358",
+  "license": "none found (no LICENSE file)",
+  "files_read": [
+   {
+    "path": "README.md",
+    "lines": 43
+   },
+   {
+    "path": "up_experiment.py",
+    "lines": 176
+   },
+   {
+    "path": "environment.py",
+    "lines": 67
+   },
+   {
+    "path": "naive.py",
+    "lines": 25
+   },
+   {
+    "path": "coup.py (oup and oup_alpha, lines 1 to 116; coup() not read)",
+    "lines": 232
+   },
+   {
+    "path": "up.py (header, bound and doubling lines)",
+    "lines": 118
+   }
+  ]
+ },
+ "excluded": [
+  {
+   "path": "Section 2 Background, pages 2 to 3",
+   "reason": "express depth; skimmed, nothing claimed from it"
+  },
+  {
+   "path": "Section 4 COUP, 5.2, 5.3, Figures 3 to 7",
+   "reason": "not the reproduced result"
+  },
+  {
+   "path": "Appendix A proofs, B doubling condition, C percentage gap experiment",
+   "reason": "not the reproduced result"
+  },
+  {
+   "path": "Figure 1 and 2 cplex_rcw and cplex_region panels",
+   "reason": "reproduction limited to the minisat dataset"
+  },
+  {
+   "path": "many_experiment.py, explore_experiment.py, gap_experiment.py, dubcond_experiment.py, capsandruns.py, impatient.py, structured_procrastination.py, successive_halving.py, hyperband.py, cse.py",
+   "reason": "other figures and baselines"
+  }
+ ],
+ "open_questions": [
+  "Paper's alpha uses ln(11 n m^2 (log kappa + 1)^2 / delta); code uses 4 * 2.705808 (about 10.82) and log2(kappa). Which one produced Figure 1?",
+  "Figure 1 line ends near epsilon 0.09; up_experiment.py sets epsilon_min = 0.09 and delta = 0.1, which the paper text does not state.",
+  "Number of configurations and instances in the minisat dataset is not stated in the sections read; check it from the data file.",
+  "measurements.dump is a pickle; confirm it holds only plain containers before loading.",
+  "Runtime of up_experiment.py on minisat is unmeasured; the under-15-minute estimate is unverified."
+ ]
+}

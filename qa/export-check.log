@@ -1,0 +1,4 @@
+$ python3 website/tools/check_export.py "qa/exports/case-card-seed-1002.json"
+exit 0
+export check PASS case-card-seed-1002.json
+

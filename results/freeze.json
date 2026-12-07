@@ -1,0 +1,15 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-02T04:25:25+0530",
+ "files": {
+  "PROTOCOL.md": "70729c49fcb90e451f6a4746e95fc5bcd45565cc1f4a2f32d0d442b7c0d8f317",
+  "environment/pyproject.toml": "5b0d579f98f508ef7c9de89fc19300ae45f574be6bf5ef2c97fbbd540a47a446",
+  "environment/uv.lock": "fcaea560f4af65295ce9cc6229f31be23ec9680d943137bc260f88a9852c097f",
+  "scripts/baseline.py": "91637553c8bef8ec1fb3f38177888bf0b907b45acb0f898204695cd358f6c8c9",
+  "scripts/dev_power.py": "19b80c8449fd74ec551d4e83de12ff136ed06cf4717ffc5d6cab3c7910d08e7d",
+  "scripts/ext_worker.py": "87614165ddd0eaf6788b2c5175281944e9c68dff2e969e43592f91e84875bc88",
+  "scripts/run_extension.py": "4e0a191fb1cb94707a0367e1537e5a9ab1fac885ab4aa25bf9f21dd90f29431e",
+  "src/coupcmp/core.py": "3707255a98a7341fba1145a7cb8a1ccfc666380ee6be388a8af443d2af98acd4",
+  "tests/test_core.py": "2d6aa02d1398caa3c35081e32af3e75413e16b16bf4cd474e0d9ea81a0aceb1e"
+ }
+}

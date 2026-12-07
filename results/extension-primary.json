@@ -1,0 +1,24 @@
+{
+ "endpoint": "mean D = log10(UP/OUP days) random pool minus top pool, seeds 1000-1004",
+ "D_per_seed": {
+  "1000": 0.5020161653092284,
+  "1001": 0.5261891583033629,
+  "1002": 0.397705402897758,
+  "1003": 0.44719529044221984,
+  "1004": 0.2882364909083508
+ },
+ "n_finished": 5,
+ "mean_D": 0.432268501572184,
+ "sd_D": 0.09466845207011554,
+ "t": 10.210178078453064,
+ "df": 4,
+ "p_one_sided": 0.000259,
+ "ci95": [
+  0.3147220973248039,
+  0.549814905819564
+ ],
+ "seeds_D_positive": 5,
+ "target": "mean D >= 0.2 and p < 0.05 and 5 of 5 D > 0",
+ "verdict": "supported",
+ "p_method": "numerical integration of Student t density, df 4 (scipy not installed)"
+}

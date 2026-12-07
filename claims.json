@@ -1,0 +1,196 @@
+{
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Across 5 of 5 seeds, OUP's speedup over UP was smaller on a pool of 100 near-optimal minisat configurations than on a random pool of 100.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension-primary.json#/seeds_D_positive",
+    "results/extension-primary.json#/n_finished"
+   ],
+   "display_values": [
+    "5",
+    "100"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Mean D = log10(UP days / OUP days) on the random pool minus the top pool was 0.432 (SD 0.095), 95 percent t interval 0.315 to 0.550, one-sided paired t test t = 10.21, df 4, p = 0.00026.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension-primary.json#/mean_D",
+    "results/extension-primary.json#/sd_D",
+    "results/extension-primary.json#/ci95",
+    "results/extension-primary.json#/t",
+    "results/extension-primary.json#/p_one_sided"
+   ],
+   "display_values": [
+    "0.432",
+    "0.095",
+    "0.315",
+    "0.550",
+    "10.21",
+    "4",
+    "0.00026"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Per seed, D was 0.502, 0.526, 0.398, 0.447 and 0.288.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension-primary.json#/D_per_seed"
+   ],
+   "display_values": [
+    "0.502",
+    "0.526",
+    "0.398",
+    "0.447",
+    "0.288"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "The speedup on the random pool is about 2.7 times the speedup on the top pool.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension-primary.json#/mean_D"
+   ],
+   "display_values": [
+    "2.7"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "OUP was 8.95 to 17.34 times faster than UP on the random pools and 4.30 to 5.38 times faster on the top pools, so OUP stayed faster on 10 of 10 pools.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension/seed1000.json#/arms",
+    "results/extension/seed1004.json#/arms",
+    "results/extension/seed1001.json#/arms",
+    "results/extension/seed1003.json#/arms"
+   ],
+   "display_values": [
+    "8.95",
+    "17.34",
+    "4.30",
+    "5.38",
+    "10"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "OUP needed 14.1 to 23.5 CPU days on the random pools and 40.2 to 48.7 on the top pools; UP needed 210.7 to 244.1 and 209.2 to 216.4.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension/seed1000.json#/arms",
+    "results/extension/seed1001.json#/arms",
+    "results/extension/seed1003.json#/arms",
+    "results/extension/seed1004.json#/arms"
+   ],
+   "display_values": [
+    "14.1",
+    "23.5",
+    "40.2",
+    "48.7",
+    "210.7",
+    "244.1",
+    "209.2",
+    "216.4"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "On the random pools, OUP spent 0.06 to 0.19 of its time on configurations more than 0.1 below the best, against 0.38 to 0.52 for UP.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension/seed1004.json#/arms/random",
+    "results/extension/seed1003.json#/arms/random",
+    "results/extension/seed1000.json#/arms/random"
+   ],
+   "display_values": [
+    "0.06",
+    "0.19",
+    "0.1",
+    "0.38",
+    "0.52"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "On the full pool of 972 configurations, seed 987, OUP reached epsilon 0.09 in 127.6 CPU days against 2,232.3 for UP under log-Laplace utility (ratio 17.5), and 150.9 against 1,560.1 under uniform utility (ratio 10.3), within a factor of 1.2 of Figure 1.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/baseline/seed987.json#/runs",
+    "BASELINE_FIDELITY.md"
+   ],
+   "display_values": [
+    "972",
+    "987",
+    "0.09",
+    "127.6",
+    "2,232.3",
+    "17.5",
+    "150.9",
+    "1,560.1",
+    "10.3",
+    "1.2",
+    "1"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "An independent validator recomputed every number from the data and passed 134 of 134 checks, rejecting 7 of 7 planted corruptions.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/extension-validation.json#/n_checks_ok",
+    "results/extension-validation.json#/corruption_tests"
+   ],
+   "display_values": [
+    "134",
+    "7"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "A clean rerun of all 5 seeds matched the first run on 25 fields per seed, with a largest absolute difference of 0.0.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/rerun.json#/matched",
+    "results/rerun.json#/max_abs_float_difference"
+   ],
+   "display_values": [
+    "5",
+    "25",
+    "0.0"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "The data are 972 minisat configurations by 20,118 CNFuzzDD instances with runtimes capped at 900 s; the near-optimal pool draws 100 from the top 150.",
+   "label": "locally frozen",
+   "evidence": [
+    "PROTOCOL.md",
+    "results/freeze.json"
+   ],
+   "display_values": [
+    "972",
+    "20,118",
+    "900",
+    "100",
+    "150"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "A clean rerun of the baseline seed 987 is unrun.",
+   "label": "unrun",
+   "evidence": [
+    "results/rerun.json#/not_rerun"
+   ],
+   "display_values": [
+    "987"
+   ]
+  }
+ ]
+}

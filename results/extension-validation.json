@@ -1,0 +1,736 @@
+{
+ "validator": "validate/validate_extension.py",
+ "inputs": {
+  "results/extension/seed1000.json": "b2d1cc2e5d87a072866aeb21313b113778453b73779bc57f4154429a64f5d504",
+  "results/extension/seed1001.json": "8e5e4516207d11c3e934bf6e49555dcfbfce69d951b35e6054747eb33aa19093",
+  "results/extension/seed1002.json": "1a3168b231a92d5eee0b9c657261462e12e901cc1ce6992503d98cf8206494c7",
+  "results/extension/seed1003.json": "96436393a807ff16a5fc80dcc18b197e160ab1b5e7006d20f3f799def6b18a79",
+  "results/extension/seed1004.json": "9b5554fa16492979921724f8555c4deeec3998e1ac7b7357042624355a22eef7",
+  "results/extension-primary.json": "84b3d8ce6388d310fe6e529dc69a5e2589fd31e0b02526cf9ae2d9ca816fab85",
+  "results/extension/progress.jsonl": "77287cb0c3d822d5bcc89384ca5a1e1bc20b451f5b709c2f2a1d32259071eb76",
+  "results/extension/receipts/seed1000.json.gz": "1522b178a4e42d183165c323f48b1dae2a2dd351f613b64b92d2661294150640",
+  "results/extension/receipts/seed1001.json.gz": "55aff4e25a84e7f5828dffbcbbb02738069f70e5d0d56d04092dd6e7c51e99e2",
+  "results/extension/receipts/seed1002.json.gz": "1c62631af8d692abd486550151d0a0f187e7aff32590a0f98aaa959dc2b73912",
+  "results/extension/receipts/seed1003.json.gz": "13de44ef6c6b96c2754d7fc81f566b5df32b25943828faec74b3a85edeef4634",
+  "results/extension/receipts/seed1004.json.gz": "51819f6a1533c7e5218d6dda4ff31e9ee08718f506980c1981b4f429c48a6758",
+  "cache/datasets/coup-icar/measurements.dump": "41dfd327607b88ecade378cea2b022de33d8b3a3f9a2cc57162431e122947882"
+ },
+ "passed": true,
+ "n_checks": 134,
+ "n_checks_ok": 134,
+ "checks": [
+  {
+   "name": "data sha256 matches PROTOCOL.md",
+   "ok": true,
+   "detail": "41dfd327607b88ecade378cea2b022de33d8b3a3f9a2cc57162431e122947882"
+  },
+  {
+   "name": "data shape 972 x 20118",
+   "ok": true,
+   "detail": "972 configs"
+  },
+  {
+   "name": "seed set",
+   "ok": true,
+   "detail": "[1000, 1001, 1002, 1003, 1004]"
+  },
+  {
+   "name": "seed 1000 header",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1000 random membership",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1000 random max_gap",
+   "ok": true,
+   "detail": "0.7341097952365946 vs 0.7341097952365945"
+  },
+  {
+   "name": "seed 1000 random median_gap",
+   "ok": true,
+   "detail": "0.1130961641867968 vs 0.1130961641867968"
+  },
+  {
+   "name": "seed 1000 random oup days positive",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1000 random oup pick_gap in pool range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1000 random oup share_time_far in [0,1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1000 random up days positive",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1000 random up pick_gap in pool range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1000 random up share_time_far in [0,1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1000 random log10_ratio",
+   "ok": true,
+   "detail": "1.1350525492622106"
+  },
+  {
+   "name": "seed 1000 top membership",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1000 top pool within top 150",
+   "ok": true,
+   "detail": "0 outside"
+  },
+  {
+   "name": "seed 1000 top max_gap",
+   "ok": true,
+   "detail": "0.03676010608392144 vs 0.03676010608392122"
+  },
+  {
+   "name": "seed 1000 top median_gap",
+   "ok": true,
+   "detail": "0.01789620378324197 vs 0.017896203783241638"
+  },
+  {
+   "name": "seed 1000 top oup days positive",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1000 top oup pick_gap in pool range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1000 top up days positive",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1000 top up pick_gap in pool range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1000 top log10_ratio",
+   "ok": true,
+   "detail": "0.6330363839529821"
+  },
+  {
+   "name": "seed 1000 random and top pools differ",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1000 D matches seed file",
+   "ok": true,
+   "detail": "0.5020161653092284"
+  },
+  {
+   "name": "seed 1000 D matches primary",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1000 receipt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1001 header",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1001 random membership",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1001 random max_gap",
+   "ok": true,
+   "detail": "0.7755825690855754 vs 0.7755825690855757"
+  },
+  {
+   "name": "seed 1001 random median_gap",
+   "ok": true,
+   "detail": "0.10591360612115652 vs 0.10591360612115674"
+  },
+  {
+   "name": "seed 1001 random oup days positive",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1001 random oup pick_gap in pool range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1001 random oup share_time_far in [0,1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1001 random up days positive",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1001 random up pick_gap in pool range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1001 random up share_time_far in [0,1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1001 random log10_ratio",
+   "ok": true,
+   "detail": "1.23858405846509"
+  },
+  {
+   "name": "seed 1001 top membership",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1001 top pool within top 150",
+   "ok": true,
+   "detail": "0 outside"
+  },
+  {
+   "name": "seed 1001 top max_gap",
+   "ok": true,
+   "detail": "0.03791034105779545 vs 0.03791034105779567"
+  },
+  {
+   "name": "seed 1001 top median_gap",
+   "ok": true,
+   "detail": "0.02060389281685787 vs 0.020603892816858094"
+  },
+  {
+   "name": "seed 1001 top oup days positive",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1001 top oup pick_gap in pool range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1001 top up days positive",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1001 top up pick_gap in pool range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1001 top log10_ratio",
+   "ok": true,
+   "detail": "0.7123949001617271"
+  },
+  {
+   "name": "seed 1001 random and top pools differ",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1001 D matches seed file",
+   "ok": true,
+   "detail": "0.5261891583033629"
+  },
+  {
+   "name": "seed 1001 D matches primary",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1001 receipt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1002 header",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1002 random membership",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1002 random max_gap",
+   "ok": true,
+   "detail": "0.7741008441146313 vs 0.7741008441146312"
+  },
+  {
+   "name": "seed 1002 random median_gap",
+   "ok": true,
+   "detail": "0.1089105162340312 vs 0.10891051623403114"
+  },
+  {
+   "name": "seed 1002 random oup days positive",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1002 random oup pick_gap in pool range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1002 random oup share_time_far in [0,1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1002 random up days positive",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1002 random up pick_gap in pool range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1002 random up share_time_far in [0,1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1002 random log10_ratio",
+   "ok": true,
+   "detail": "1.0549568692087712"
+  },
+  {
+   "name": "seed 1002 top membership",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1002 top pool within top 150",
+   "ok": true,
+   "detail": "0 outside"
+  },
+  {
+   "name": "seed 1002 top max_gap",
+   "ok": true,
+   "detail": "0.03791034105779545 vs 0.03791034105779567"
+  },
+  {
+   "name": "seed 1002 top median_gap",
+   "ok": true,
+   "detail": "0.019522862764664695 vs 0.019522862764664917"
+  },
+  {
+   "name": "seed 1002 top oup days positive",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1002 top oup pick_gap in pool range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1002 top up days positive",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1002 top up pick_gap in pool range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1002 top log10_ratio",
+   "ok": true,
+   "detail": "0.6572514663110132"
+  },
+  {
+   "name": "seed 1002 random and top pools differ",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1002 D matches seed file",
+   "ok": true,
+   "detail": "0.397705402897758"
+  },
+  {
+   "name": "seed 1002 D matches primary",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1002 receipt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1003 header",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1003 random membership",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1003 random max_gap",
+   "ok": true,
+   "detail": "0.7775505041695068 vs 0.7775505041695067"
+  },
+  {
+   "name": "seed 1003 random median_gap",
+   "ok": true,
+   "detail": "0.12177891512643274 vs 0.12177891512643263"
+  },
+  {
+   "name": "seed 1003 random oup days positive",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1003 random oup pick_gap in pool range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1003 random oup share_time_far in [0,1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1003 random up days positive",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1003 random up pick_gap in pool range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1003 random up share_time_far in [0,1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1003 random log10_ratio",
+   "ok": true,
+   "detail": "1.1782406278301216"
+  },
+  {
+   "name": "seed 1003 top membership",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1003 top pool within top 150",
+   "ok": true,
+   "detail": "0 outside"
+  },
+  {
+   "name": "seed 1003 top max_gap",
+   "ok": true,
+   "detail": "0.03791034105779545 vs 0.03791034105779567"
+  },
+  {
+   "name": "seed 1003 top median_gap",
+   "ok": true,
+   "detail": "0.018892979272813748 vs 0.01889297927281386"
+  },
+  {
+   "name": "seed 1003 top oup days positive",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1003 top oup pick_gap in pool range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1003 top up days positive",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1003 top up pick_gap in pool range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1003 top log10_ratio",
+   "ok": true,
+   "detail": "0.7310453373879018"
+  },
+  {
+   "name": "seed 1003 random and top pools differ",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1003 D matches seed file",
+   "ok": true,
+   "detail": "0.44719529044221984"
+  },
+  {
+   "name": "seed 1003 D matches primary",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1003 receipt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1004 header",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1004 random membership",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1004 random max_gap",
+   "ok": true,
+   "detail": "0.6430046487557208 vs 0.6430046487557208"
+  },
+  {
+   "name": "seed 1004 random median_gap",
+   "ok": true,
+   "detail": "0.09099018844533108 vs 0.09099018844533097"
+  },
+  {
+   "name": "seed 1004 random oup days positive",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1004 random oup pick_gap in pool range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1004 random oup share_time_far in [0,1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1004 random up days positive",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1004 random up pick_gap in pool range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1004 random up share_time_far in [0,1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1004 random log10_ratio",
+   "ok": true,
+   "detail": "0.9521052079240963"
+  },
+  {
+   "name": "seed 1004 top membership",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1004 top pool within top 150",
+   "ok": true,
+   "detail": "0 outside"
+  },
+  {
+   "name": "seed 1004 top max_gap",
+   "ok": true,
+   "detail": "0.03791034105779545 vs 0.03791034105779567"
+  },
+  {
+   "name": "seed 1004 top median_gap",
+   "ok": true,
+   "detail": "0.02235773885633563 vs 0.022357738856335907"
+  },
+  {
+   "name": "seed 1004 top oup days positive",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1004 top oup pick_gap in pool range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1004 top up days positive",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1004 top up pick_gap in pool range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1004 top log10_ratio",
+   "ok": true,
+   "detail": "0.6638687170157455"
+  },
+  {
+   "name": "seed 1004 random and top pools differ",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1004 D matches seed file",
+   "ok": true,
+   "detail": "0.2882364909083508"
+  },
+  {
+   "name": "seed 1004 D matches primary",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1004 receipt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "progress: 5 of 5 exit 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D_per_seed keys",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary mean_D",
+   "ok": true,
+   "detail": "0.432268501572184 vs 0.432268501572184"
+  },
+  {
+   "name": "primary sd_D",
+   "ok": true,
+   "detail": "0.09466845207011554 vs 0.09466845207011554"
+  },
+  {
+   "name": "primary t",
+   "ok": true,
+   "detail": "10.210178078453064 vs 10.210178078453064"
+  },
+  {
+   "name": "primary df",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary p (reported to 3 significant figures)",
+   "ok": true,
+   "detail": "0.0002592465132454924"
+  },
+  {
+   "name": "primary ci95",
+   "ok": true,
+   "detail": "[0.3147220928710429, 0.5498149102733251]"
+  },
+  {
+   "name": "seeds_D_positive",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n_finished",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "verdict per PROTOCOL.md",
+   "ok": true,
+   "detail": "supported"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "swap two seeds' D in the primary record",
+   "rejected": true
+  },
+  {
+   "name": "swap two seed output files",
+   "rejected": true
+  },
+  {
+   "name": "change one OUP time by 1 percent",
+   "rejected": true
+  },
+  {
+   "name": "change the reported mean D by 0.01",
+   "rejected": true
+  },
+  {
+   "name": "replace a top-pool member with a configuration outside the top 150",
+   "rejected": true
+  },
+  {
+   "name": "swap the random and top arm labels in one seed",
+   "rejected": true
+  },
+  {
+   "name": "flip the verdict label",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.432268501572184,
+  "mean_D": 0.432268501572184,
+  "sd_D": 0.09466845207011554,
+  "t": 10.210178078453064,
+  "df": 4,
+  "p_one_sided": 0.0002592465132454924,
+  "ci95": [
+   0.3147220928710429,
+   0.5498149102733251
+  ],
+  "seeds_D_positive": 5
+ }
+}
