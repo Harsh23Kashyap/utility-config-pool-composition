@@ -1,5 +1,7 @@
 # Pool composition and OUP's speedup over UP
 
+[Open the interactive study](https://harsh23kashyap.github.io/utility-config-pool-composition/)
+
 A small reproduction and extension of Graham and Leyton-Brown, "Utilitarian Algorithm Configuration for Infinite Parameter Spaces" (ICLR 2025, arXiv 2405.18246 v3), on the paper's public minisat runtime data, with a static website that shows the result per seed.
 
 ## Question

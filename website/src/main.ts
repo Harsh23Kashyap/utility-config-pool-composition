@@ -35,7 +35,8 @@ function render(data: StudyData): void {
   app.innerHTML = `
   <section class="split" aria-labelledby="q">
     <div class="lead">
-      <h1 id="q">Does OUP still save solver time when every configuration in the pool is already good?</h1>
+      <h1 id="q">How much faster is OUP when the solver shortlist is already strong?</h1>
+      <p><strong>OUP was faster on all ten MiniSat pools. Its speedup was smaller on the five shortlists drawn from top configurations.</strong></p>
       <p class="lede">OUP and UP are two procedures that run solver configurations on test instances until they can name one whose utility is within a set gap of the best. Graham and Leyton-Brown report that OUP gets there with far fewer CPU days. We asked whether that saving depends on how many clearly worse configurations the pool holds.</p>
       <dl class="pair-list facts">
         <dt>The paper's setting, rerun here</dt>
