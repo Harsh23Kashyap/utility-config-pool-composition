@@ -61,7 +61,7 @@ From FINDINGS.md: one solver, one utility, one pool size, 5 seeds, a reimplement
 
 Our code is MIT (LICENSE). The paper is by Graham and Leyton-Brown. The minisat measurements come from https://www.cs.ubc.ca/~drgraham/datasets/dataset_icar.zip, which states no license and is not redistributed here. The authors' code repository has no license file, so none of it is included. See DATA_AND_LICENSES.md and THIRD_PARTY_NOTICES.md.
 
-Written with AI assistance and checked by the author. This project is not affiliated with or endorsed by the paper's authors or their institution.
+This project is not affiliated with or endorsed by the paper's authors or their institution.
 
 ## Running the scripts from this repository
 
