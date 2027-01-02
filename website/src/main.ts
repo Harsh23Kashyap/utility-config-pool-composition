@@ -35,9 +35,11 @@ function render(data: StudyData): void {
   app.innerHTML = `
   <section class="split" aria-labelledby="q">
     <div class="lead">
-      <h1 id="q">How much faster is OUP when the solver shortlist is already strong?</h1>
-      <p><strong>OUP was faster on all ten MiniSat pools. Its speedup was smaller on the five shortlists drawn from top configurations.</strong></p>
-      <p class="lede">OUP and UP are two procedures that run solver configurations on test instances until they can name one whose utility is within a set gap of the best. Graham and Leyton-Brown report that OUP gets there with far fewer CPU days. We asked whether that saving depends on how many clearly worse configurations the pool holds.</p>
+      <h1 id="q">How much does a stronger solver shortlist change OUP’s speedup?</h1>
+      <p>Over five paired seeds, OUP’s speedup over UP was <strong>about 2.7 times as large on random pools</strong> as on pools of top MiniSat configurations. OUP was still faster in all ten pools.</p>
+      <p><a class="action" href="#bench">Compare the saved random and top pools</a></p>
+      <details>
+        <summary>See the CPU-time ranges and full-pool comparison</summary>
       <dl class="pair-list facts">
         <dt>The paper's setting, rerun here</dt>
         <dd>On the full pool of ${fig("C8", 0)} minisat configurations, OUP needed ${fig("C8", 3)} CPU days and UP ${fig("C8", 4)}, a ratio of ${fig("C8", 5)}.</dd>
@@ -46,7 +48,7 @@ function render(data: StudyData): void {
         <dt>Control, random pools of ${fig("C1", 1)}</dt>
         <dd>OUP was ${fig("C5", 0)} to ${fig("C5", 1)} times faster than UP on random pools and ${fig("C5", 2)} to ${fig("C5", 3)} times on top pools. OUP stayed faster on ${fig("C5", 4)} of ${fig("C5", 4)} pools.</dd>
       </dl>
-      <p><a class="action" href="#bench">Open the seed bench</a></p>
+      </details>
     </div>
     <aside class="card punch" aria-labelledby="saved-h">
       <h2 id="saved-h">Saved case: seed <span class="fig">${saved.seed}</span>, pools of ${fig("C1", 1)}</h2>
